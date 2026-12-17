@@ -16,8 +16,10 @@ Here are some ideas to get you started:
 -->
 ## 👨‍💻 Who Am I?
 <img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/refs/heads/main/Assets/git-home.gif" min-width="300px" max-width="200px" width="250px" align="right">
+This is my required portfolio: https://kavya-portfolio-weld.vercel.app
 
 I am **P Kavya Sai**
+
 * 🎓 Computer Science Engineering Student specializing in Natural Language Processing (NLP)
 * 💡 Passionate about Software Development, Artificial Intelligence, and Cloud Technologies
 * 🚀 Love building projects that solve real-world problems
